@@ -5,7 +5,7 @@
 注意：若域名突然無法打開，嘗試將http換成https訪問，可臨時解決！
 
 現用地址：
-1.  [https://cmdh.fun](https://cmdh.fun)
+1.  [https://cmdh.xyz](https://cmdh.xyz)
 2.  [https://cmdh.live](https://cmdh.live)
 
 永久地址：[https://cmdh.me](https://cmdh.me)
